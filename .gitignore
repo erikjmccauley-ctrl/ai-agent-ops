@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+backend.hcl
+override.tf
+
+# Lambda build artifacts
+build/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.env
